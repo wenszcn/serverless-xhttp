@@ -10,7 +10,7 @@ const { spawn } = require('child_process');
 const UUID = process.env.UUID || 'de04add9-5c68-8bab-950c-08cd5320df18'; // 强烈建议通过环境变量覆盖
 const PORT = parseInt(process.env.PORT, 10) || 3000;
 const SUB_PATH = process.env.SUB_PATH || 'sub';
-const XHTTP_PATH = process.env.XHTTP_PATH || `/${UUID}`;
+const XHTTP_PATH = process.env.XHTTP_PATH || UUID.slice(0, 8);
 const DOMAIN = process.env.DOMAIN || ''; // 若未用 Argo 且有直连反代域名时填写
 const NAME = process.env.NAME || 'Node-XHTTP';
 
